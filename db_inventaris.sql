@@ -53,7 +53,6 @@ INSERT INTO `barang` (`id_barang`, `id_kategori`, `kode_barang`, `nama_barang`, 
 (10, 7, 'BRG010', 'Flashdisk USB 3.0 64 GB', 0, '710a11ced5fff585699980901c6fb1aa.png'),
 (11, 8, 'BRG011', 'Webcam USB Full HD 1080p', 8, '8a2ad754fc973441b729771a639fae7b.png'),
 (12, 9, 'BRG012', 'Mousepad Desk Mat 80 x 30 cm', 11, 'f6ab330498d07623ace7083fc2e9f1ba.png'),
-(13, 10, 'BRG020', 'Mouse', 0, 'da2334af97e0eb48c0696a28ba18303c.jpg');
 
 -- --------------------------------------------------------
 
